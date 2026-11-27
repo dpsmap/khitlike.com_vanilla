@@ -1,0 +1,62 @@
+:root {
+  /* Brand & Accent Colors */
+  --color-brand-crimson: #880e0a;
+  --color-brand-crimson-alt: #8d090b;
+  --color-brand-coral: #dd4a57;
+  --color-link-blue: #0331f7;
+  --color-link-blue-hover: #374df3;
+  --color-text-dark: #000000;
+
+  /* Surface & Canvas Colors */
+  --color-body-bg: #ffffff;
+  --color-canvas-cream: #ffffcc;
+  --color-hero-bg: #ffffff;
+  --color-footer-bg: #880e0a;
+  --color-footer-text: #ffffff;
+  --color-footer-link: #ffffcc;
+  --color-footer-link-hover: #ffffff;
+
+  /* Center Panel Vertical Gradients (sampled from source no_01..no_04.jpg) */
+  --gradient-panel-export: linear-gradient(180deg, #f6c47b 0%, #fadda5 50%, #fcfad3 100%);
+  --gradient-panel-address: linear-gradient(180deg, #ecbff6 0%, #f3d8eb 50%, #f9f3dd 100%);
+  --gradient-panel-contact: linear-gradient(180deg, #bffade 0%, #d2f9da 50%, #f0fcd8 100%);
+  --gradient-panel-rice: linear-gradient(180deg, #74af6b 0%, #9bc36d 50%, #d2df6d 100%);
+
+  /* Typography */
+  --font-family-base: Arial, Tahoma, Verdana, sans-serif;
+  --font-family-display: "Arial Black", "Arial Bold", Gadget, sans-serif;
+  --font-size-base: 18px;
+  --font-size-hero-title: clamp(28px, 6.8vw, 45px);
+  --font-size-marquee: 18px;
+  --font-size-lead: clamp(19px, 3vw, 22px);
+  --font-size-footer: 11px;
+  --line-height-base: 25px;
+  --line-height-lead: 30px;
+
+  /* Layout Dimensions */
+  --layout-max-width: 994px;
+  --rail-left-width: 99px;
+  --col-left-width: 164px;
+  --col-center-width: 450px;
+  --col-right-width: 176px;
+  --rail-right-width: 93px;
+  --product-thumb-size: 156px;
+  --rice-thumb-width: 145px;
+  --rice-thumb-height: 140px;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --gap-panel-1: 26px;
+  --gap-panel-2: 24px;
+  --gap-panel-3: 30px;
+
+  /* Radii, Shadows & Transitions */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-card-hover: 0 6px 18px rgba(136, 14, 10, 0.16);
+  --shadow-lightbox: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --transition-fast: 0.2s ease;
+}
